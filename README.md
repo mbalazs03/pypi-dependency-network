@@ -18,6 +18,13 @@ Network analysis of the 5000 most downloaded PyPI packages (snapshot: 2026-11-01
 
 ![Affected packages and largest component after removal](figures/q3_robustness.png)
 
+## Data
+
+- Download counts (last 30 days): [top-pypi-packages](https://github.com/hugovk/top-pypi-packages) by Hugo van Kemenade (CC BY 4.0)
+- Dependencies: the [PyPI JSON API](https://docs.pypi.org/api/json/) (`requires_dist`)
+
+See [data/README.md](data/README.md) for details and licenses.
+
 ## Run
 
 ```
@@ -32,3 +39,7 @@ The data is cached in `data/`, so nothing is downloaded again. To get a fresh sn
 - Only the top 5000 packages are included, so the real blast radius can be larger.
 - Optional dependencies (extras) are skipped.
 - Python version and platform conditions are ignored, so backports like `exceptiongroup` look more important than they are on a recent Python.
+
+## License
+
+Code and figures: [MIT](LICENSE). The files in `data/` keep the licenses of their sources.
